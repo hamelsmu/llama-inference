@@ -2,20 +2,10 @@
 
 ## Supported Versions
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
-
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
+This repository is an exploratory collection of inference benchmarks and examples; it does not publish versioned releases or provide a formal security-update schedule. No versions are currently designated as supported for security updates.
 
 ## Reporting a Vulnerability
 
-Use this section to tell people how to report a vulnerability.
+Please do not report security vulnerabilities in public issues or pull requests. Use GitHub's **Report a vulnerability** option on this repository's **Security** tab to send a private report. If that option is unavailable, contact the repository maintainer privately through GitHub and ask for a secure reporting channel.
 
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+There is no guaranteed response-time SLA. The maintainers will review reports as they are able and, where possible, follow up with the reporter about validation, remediation, or next steps.
